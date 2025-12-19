@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ordering_app/theme/colors.dart';
+import 'package:ordering_app/widgets/grid_cards.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
@@ -8,6 +9,7 @@ class Home extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       bottomNavigationBar: Container(
+        padding: EdgeInsets.only(top: 0), //
         decoration: BoxDecoration(
           border: Border(top: BorderSide(color: Colors.grey.shade200)),
         ),
@@ -211,6 +213,197 @@ class Home extends StatelessWidget {
                         ),
                       ],
                     ),
+                  ),
+                ],
+              ),
+            ),
+            SizedBox(height: 10),
+            GridCards(),
+            SizedBox(height: 10),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text(
+                  "Recent shipping",
+                  style: TextStyle(fontSize: 15, fontWeight: FontWeight.w500),
+                ),
+                Row(
+                  children: [
+                    Text(
+                      "See all",
+                      style: TextStyle(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w500,
+                        color: AppColors.primaryColor,
+                      ),
+                    ),
+                    Image.asset(
+                      "assets/icons/chevron-right.png",
+                      width: 20,
+                      height: 20,
+                    ),
+                  ],
+                ),
+              ],
+            ),
+            SizedBox(height: 10),
+
+            Container(
+              padding: EdgeInsets.all(16),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(18),
+                shape: BoxShape.rectangle,
+                color: AppColors.grayColor,
+              ),
+              child: Column(
+                children: [
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Row(
+                        children: [
+                          Container(
+                            padding: EdgeInsets.all(8),
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: AppColors.primaryColor,
+                            ),
+                            child: Image.asset(
+                              "assets/icons/box.png",
+                              width: 24,
+                              height: 24,
+                            ),
+                          ),
+                          SizedBox(width: 16),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                "ID NUMBER",
+                                style: TextStyle(
+                                  fontSize: 10,
+                                  color: AppColors.grayTextColor,
+                                ),
+                                textAlign: TextAlign.start,
+                              ),
+                              Text(
+                                "A459YGJ0",
+                                textAlign: TextAlign.start,
+                                style: TextStyle(fontSize: 12),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                      Text("On the way"),
+                    ],
+                  ),
+                  SizedBox(
+                    height: 20,
+                    child: Divider(
+                      color: AppColors.grayTextColor,
+                      thickness: 0.5,
+                    ),
+                  ),
+
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Row(
+                        children: [
+                          Container(
+                            padding: EdgeInsets.all(8),
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: Colors.black,
+                            ),
+                            child: Image.asset(
+                              "assets/icons/box.png",
+                              width: 24,
+                              height: 24,
+                              color: AppColors.primaryColor,
+                            ),
+                          ),
+                          SizedBox(width: 16),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                "ID NUMBER",
+                                style: TextStyle(
+                                  fontSize: 10,
+                                  color: AppColors.grayTextColor,
+                                ),
+                                textAlign: TextAlign.start,
+                              ),
+                              Text(
+                                "A459YGJ0",
+                                textAlign: TextAlign.start,
+                                style: TextStyle(fontSize: 12),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                      Text(
+                        "Completed",
+                        style: TextStyle(color: AppColors.primaryColor),
+                      ),
+                    ],
+                  ),
+
+                  SizedBox(
+                    height: 20,
+                    child: Divider(
+                      color: AppColors.grayTextColor,
+                      thickness: 0.5,
+                    ),
+                  ),
+
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Row(
+                        children: [
+                          Container(
+                            padding: EdgeInsets.all(8),
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: Colors.black,
+                            ),
+                            child: Image.asset(
+                              "assets/icons/box.png",
+                              width: 24,
+                              height: 24,
+                              color: AppColors.primaryColor,
+                            ),
+                          ),
+                          SizedBox(width: 16),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                "ID NUMBER",
+                                style: TextStyle(
+                                  fontSize: 10,
+                                  color: AppColors.grayTextColor,
+                                ),
+                                textAlign: TextAlign.start,
+                              ),
+                              Text(
+                                "A459YGJ0",
+                                textAlign: TextAlign.start,
+                                style: TextStyle(fontSize: 12),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                      Text(
+                        "Completed",
+                        style: TextStyle(color: AppColors.primaryColor),
+                      ),
+                    ],
                   ),
                 ],
               ),
